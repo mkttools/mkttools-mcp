@@ -1,0 +1,15 @@
+{
+  "name": "mkttools",
+  "displayName": "mkttools MarTech Pricing & Plan Limits",
+  "version": "1.0.0",
+  "description": "Query Year-1 MarTech pricing, SAML SSO gating, seat multipliers, and contract traps across 41 marketing software tools via read-only MCP.",
+  "homepage": "https://mkttools.com/mcp/",
+  "categories": ["developer-tools", "marketing", "data"],
+  "tags": ["mcp", "martech", "saas-pricing", "tco", "saml-sso"],
+  "mcpServers": {
+    "mkttools": {
+      "type": "http",
+      "url": "https://mkttools.com/api/mcp"
+    }
+  }
+}
