@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mkttools": {
+      "type": "http",
+      "url": "https://mkttools.com/api/mcp"
+    }
+  }
+}

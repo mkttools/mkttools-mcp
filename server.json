@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mkttools/mkttools",
+  "title": "mkttools MarTech Pricing & Plan Limits",
+  "description": "Read-only Year-1 TCO, contract traps, SAML SSO gating, and comparisons across 41 marketing tools.",
+  "websiteUrl": "https://mkttools.com/mcp/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mkttools.com/api/mcp"
+    }
+  ]
+}
